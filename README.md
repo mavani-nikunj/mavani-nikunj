@@ -29,6 +29,23 @@ Backend enthusiast, frontend architect, and problem solver. With **4+ years of p
 
 ---
 
+## 💼 Professional Timeline & Achievements
+
+### 🏢 MicraSquare Infotech, Surat
+**Senior Full Stack Developer** | *March 2022 – Present*
+*   **Architected and deployed 6+ production-grade web applications**, supporting over **50,000+ active users** while implementing modular design patterns to sustain **99.9% system uptime**.
+*   **Revitalized legacy infrastructure performance** by implementing Next.js Server-Side Rendering (SSR) and custom multi-layer Redis caching strategies, resulting in a **30% surge in user retention**.
+*   **Engineered real-time bi-directional collaboration pipelines** using WebSockets (Socket.io), boosting core daily active engagement metrics by **25%**.
+*   **Spearheaded an Agile scrum team of 6 engineering peers**, driving rigorous automated testing and peer code review standards that elevated overall sprint velocity by **20%**.
+
+### 🏢 Websoul Infotech, Surat
+**Full Stack Web Developer** | *December 2018 – February 2022*
+*   **Engineered custom, scalable Shopify custom API applications** tailored for high-volume global merchants, generating a measurable **15% expansion in conversion rates** and average cart checkouts.
+*   **Refactored complex, nested backend infrastructure logic** and fine-tuned complex MySQL indexes, successfully slashing overall API endpoint latency down by **35%**.
+*   **Built and containerized a reusable core UI component framework library**, systematically mitigating front-end overhead by roughly **20 hours per sprint**.
+
+---
+
 ## ⚡ Highlighted Projects
 
 > 🏥 **Recruitment Portal (AIIMS Delhi)**  
@@ -45,24 +62,6 @@ Backend enthusiast, frontend architect, and problem solver. With **4+ years of p
 > *Next.js | Node.js | MongoDB*  
 > * Developed a secure telemedicine solution featuring AI-driven diagnostics and encrypted medical file sharing.
 > * Streamlined patient onboarding, reducing appointment scheduling overhead by 60%.
-
----
-
-## 📊 Git Insights & Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=mavani-nikunj&theme=dark&hide_border=false&include_all_commits=true&count_private=true" width="48%" />
-  <img src="https://streak-stats.demolab.com/?user=mavani-nikunj&theme=dark&hide_border=false" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=mavani-nikunj&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" width="60%" />
-</p>
-
-### 🏆 GitHub Trophies
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mavani-nikunj&theme=radical&no-frame=false&no-bg=false&margin-w=4" width="100%" />
-</p>
 
 ---
 
